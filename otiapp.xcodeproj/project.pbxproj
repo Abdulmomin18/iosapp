@@ -1,0 +1,932 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1FF35A59264EDC21008CDB5F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1FF35A58264EDC21008CDB5F /* GoogleService-Info.plist */; };
+		1FF35A5A264EDC21008CDB5F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1FF35A58264EDC21008CDB5F /* GoogleService-Info.plist */; };
+		1FF35A5B264EDC21008CDB5F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1FF35A58264EDC21008CDB5F /* GoogleService-Info.plist */; };
+		8D07438F1FD9559C000C9F40 /* awsconfiguration.json in Resources */ = {isa = PBXBuildFile; fileRef = 8D07438E1FD9559C000C9F40 /* awsconfiguration.json */; };
+		8D0743911FDA8A87000C9F40 /* VideoReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0743901FDA8A87000C9F40 /* VideoReview.swift */; };
+		8D0C62501DCBB8B800AE4802 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D0C624F1DCBB8B800AE4802 /* Photos.framework */; };
+		8D27C8DD1E40FAF00049ECD3 /* VideosViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA80F761DE45F2200324917 /* VideosViewController.swift */; };
+		8D295A471DFAB772008CC54F /* OTIUpload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D295A461DFAB772008CC54F /* OTIUpload.swift */; };
+		8D34FFEC203C47DC00F479E3 /* OTIVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D34FFEB203C47DC00F479E3 /* OTIVideo.swift */; };
+		8D3A7CE61E0D123500B1C723 /* beep_tone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8D3A7CE51E0D123400B1C723 /* beep_tone.mp3 */; };
+		8D3A7CEE1E24E53100B1C723 /* long_beep.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8D3A7CED1E24E53100B1C723 /* long_beep.mp3 */; };
+		8D680E921DF09CB200738D85 /* VideoPlayerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D680E911DF09CB200738D85 /* VideoPlayerViewController.swift */; };
+		8D680E991DF1C0C800738D85 /* ASBPlayerScrubbing.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D680E981DF1C0C800738D85 /* ASBPlayerScrubbing.m */; };
+		8D680EA21DF6EE5300738D85 /* OTIGlobalFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D680EA11DF6EE5300738D85 /* OTIGlobalFunctions.swift */; };
+		8D6D87F72562AACB0057A3EC /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D6D87F62562AACB0057A3EC /* CoreServices.framework */; };
+		8D7230311DF035BA00230F83 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7230301DF035BA00230F83 /* Constants.swift */; };
+		8D91CB951FDE762F002CDB81 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8D91CB941FDE762E002CDB81 /* Assets.xcassets */; };
+		8DA80F791DE481C100324917 /* OTINavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA80F781DE481C100324917 /* OTINavigationController.swift */; };
+		8DA80F871DE5B5DF00324917 /* CustomActivityIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA80F861DE5B5DF00324917 /* CustomActivityIndicatorView.swift */; };
+		8DAB276B1E03F910008E34AE /* DownLoadedCourseVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DAB276A1E03F910008E34AE /* DownLoadedCourseVideo.swift */; };
+		8DB4A5DA2315A17000006209 /* NetworkState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB4A5D92315A17000006209 /* NetworkState.swift */; };
+		8DBE313E1DDB6C9400028A61 /* VideoRecorderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DBE313D1DDB6C9400028A61 /* VideoRecorderViewController.swift */; };
+		8DE0D9FF1E0047BB00CCE9DC /* RecordedVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DE0D9FE1E0047BB00CCE9DC /* RecordedVideo.swift */; };
+		8DEE73E11DC77EA900EC8C68 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEE73E01DC77EA900EC8C68 /* AppDelegate.swift */; };
+		8DEE73E61DC77EA900EC8C68 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8DEE73E41DC77EA900EC8C68 /* Main.storyboard */; };
+		8DEE73EB1DC77EA900EC8C68 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8DEE73E91DC77EA900EC8C68 /* LaunchScreen.storyboard */; };
+		8DEE73F61DC77EA900EC8C68 /* otiappTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEE73F51DC77EA900EC8C68 /* otiappTests.swift */; };
+		8DEE74011DC77EA900EC8C68 /* otiappUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEE74001DC77EA900EC8C68 /* otiappUITests.swift */; };
+		8DEE740F1DC8A1F200EC8C68 /* OTIViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEE740E1DC8A1F200EC8C68 /* OTIViewController.swift */; };
+		A8103945E2AC1E31C04BE047 /* Pods_otiapp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33C9C21FBEDD12DBED23D8D1 /* Pods_otiapp.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8DEE73F21DC77EA900EC8C68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8DEE73D51DC77EA900EC8C68 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8DEE73DC1DC77EA900EC8C68;
+			remoteInfo = otiapp;
+		};
+		8DEE73FD1DC77EA900EC8C68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8DEE73D51DC77EA900EC8C68 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8DEE73DC1DC77EA900EC8C68;
+			remoteInfo = otiapp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1FF35A58264EDC21008CDB5F /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		33C9C21FBEDD12DBED23D8D1 /* Pods_otiapp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_otiapp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		49C4F02AF5F06C8F99E1689E /* Pods-otiapp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-otiapp.release.xcconfig"; path = "Pods/Target Support Files/Pods-otiapp/Pods-otiapp.release.xcconfig"; sourceTree = "<group>"; };
+		8D07438E1FD9559C000C9F40 /* awsconfiguration.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = awsconfiguration.json; sourceTree = "<group>"; };
+		8D0743901FDA8A87000C9F40 /* VideoReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoReview.swift; sourceTree = "<group>"; };
+		8D0C624F1DCBB8B800AE4802 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		8D295A461DFAB772008CC54F /* OTIUpload.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OTIUpload.swift; sourceTree = "<group>"; };
+		8D34FFEB203C47DC00F479E3 /* OTIVideo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTIVideo.swift; sourceTree = "<group>"; };
+		8D3A7CE51E0D123400B1C723 /* beep_tone.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = beep_tone.mp3; sourceTree = "<group>"; };
+		8D3A7CED1E24E53100B1C723 /* long_beep.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = long_beep.mp3; sourceTree = "<group>"; };
+		8D680E911DF09CB200738D85 /* VideoPlayerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VideoPlayerViewController.swift; sourceTree = "<group>"; };
+		8D680E961DF1C0B100738D85 /* otiapp-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "otiapp-Bridging-Header.h"; sourceTree = "<group>"; };
+		8D680E971DF1C0C800738D85 /* ASBPlayerScrubbing.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASBPlayerScrubbing.h; sourceTree = "<group>"; };
+		8D680E981DF1C0C800738D85 /* ASBPlayerScrubbing.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASBPlayerScrubbing.m; sourceTree = "<group>"; };
+		8D680E9A1DF5930600738D85 /* otiapp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = otiapp.entitlements; sourceTree = "<group>"; };
+		8D680EA11DF6EE5300738D85 /* OTIGlobalFunctions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OTIGlobalFunctions.swift; sourceTree = "<group>"; };
+		8D6D87F62562AACB0057A3EC /* CoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreServices.framework; path = System/Library/Frameworks/CoreServices.framework; sourceTree = SDKROOT; };
+		8D7230301DF035BA00230F83 /* Constants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		8D91CB941FDE762E002CDB81 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8DA80F761DE45F2200324917 /* VideosViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VideosViewController.swift; sourceTree = "<group>"; };
+		8DA80F781DE481C100324917 /* OTINavigationController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OTINavigationController.swift; sourceTree = "<group>"; };
+		8DA80F861DE5B5DF00324917 /* CustomActivityIndicatorView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CustomActivityIndicatorView.swift; sourceTree = "<group>"; };
+		8DAB276A1E03F910008E34AE /* DownLoadedCourseVideo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownLoadedCourseVideo.swift; sourceTree = "<group>"; };
+		8DB4A5D92315A17000006209 /* NetworkState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkState.swift; sourceTree = "<group>"; };
+		8DBE313D1DDB6C9400028A61 /* VideoRecorderViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VideoRecorderViewController.swift; sourceTree = "<group>"; };
+		8DBEAE561DCBAEE900D48FF9 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = System/Library/Frameworks/MobileCoreServices.framework; sourceTree = SDKROOT; };
+		8DE0D9FE1E0047BB00CCE9DC /* RecordedVideo.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RecordedVideo.swift; sourceTree = "<group>"; };
+		8DEE73DD1DC77EA900EC8C68 /* otiapp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = otiapp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DEE73E01DC77EA900EC8C68 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8DEE73E51DC77EA900EC8C68 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		8DEE73EA1DC77EA900EC8C68 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8DEE73EC1DC77EA900EC8C68 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8DEE73F11DC77EA900EC8C68 /* otiappTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = otiappTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DEE73F51DC77EA900EC8C68 /* otiappTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = otiappTests.swift; sourceTree = "<group>"; };
+		8DEE73F71DC77EA900EC8C68 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8DEE73FC1DC77EA900EC8C68 /* otiappUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = otiappUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DEE74001DC77EA900EC8C68 /* otiappUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = otiappUITests.swift; sourceTree = "<group>"; };
+		8DEE74021DC77EA900EC8C68 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8DEE740E1DC8A1F200EC8C68 /* OTIViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OTIViewController.swift; sourceTree = "<group>"; };
+		9587ABB61D86D25C9EC13F2A /* Pods-otiapp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-otiapp.debug.xcconfig"; path = "Pods/Target Support Files/Pods-otiapp/Pods-otiapp.debug.xcconfig"; sourceTree = "<group>"; };
+		BB0743B0E4F93ED12BBE94F2 /* Pods-otiapp.staging.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-otiapp.staging.xcconfig"; path = "Pods/Target Support Files/Pods-otiapp/Pods-otiapp.staging.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8DEE73DA1DC77EA900EC8C68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D6D87F72562AACB0057A3EC /* CoreServices.framework in Frameworks */,
+				8D0C62501DCBB8B800AE4802 /* Photos.framework in Frameworks */,
+				A8103945E2AC1E31C04BE047 /* Pods_otiapp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73EE1DC77EA900EC8C68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73F91DC77EA900EC8C68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8D295A451DFAA6EA008CC54F /* ASBPlayerScrubbing */ = {
+			isa = PBXGroup;
+			children = (
+				8D680E971DF1C0C800738D85 /* ASBPlayerScrubbing.h */,
+				8D680E981DF1C0C800738D85 /* ASBPlayerScrubbing.m */,
+			);
+			name = ASBPlayerScrubbing;
+			sourceTree = "<group>";
+		};
+		8DBEAE551DCBAEE900D48FF9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8D6D87F62562AACB0057A3EC /* CoreServices.framework */,
+				8D0C624F1DCBB8B800AE4802 /* Photos.framework */,
+				8DBEAE561DCBAEE900D48FF9 /* MobileCoreServices.framework */,
+				33C9C21FBEDD12DBED23D8D1 /* Pods_otiapp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8DEE73D41DC77EA900EC8C68 = {
+			isa = PBXGroup;
+			children = (
+				8DEE73DF1DC77EA900EC8C68 /* otiapp */,
+				8DEE73F41DC77EA900EC8C68 /* otiappTests */,
+				8DEE73FF1DC77EA900EC8C68 /* otiappUITests */,
+				8DEE73DE1DC77EA900EC8C68 /* Products */,
+				8DBEAE551DCBAEE900D48FF9 /* Frameworks */,
+				DA581719C1BDFB9C75AA4496 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		8DEE73DE1DC77EA900EC8C68 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DEE73DD1DC77EA900EC8C68 /* otiapp.app */,
+				8DEE73F11DC77EA900EC8C68 /* otiappTests.xctest */,
+				8DEE73FC1DC77EA900EC8C68 /* otiappUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8DEE73DF1DC77EA900EC8C68 /* otiapp */ = {
+			isa = PBXGroup;
+			children = (
+				1FF35A58264EDC21008CDB5F /* GoogleService-Info.plist */,
+				8D91CB941FDE762E002CDB81 /* Assets.xcassets */,
+				8DEE73E01DC77EA900EC8C68 /* AppDelegate.swift */,
+				8D295A451DFAA6EA008CC54F /* ASBPlayerScrubbing */,
+				8D3A7CE51E0D123400B1C723 /* beep_tone.mp3 */,
+				8D7230301DF035BA00230F83 /* Constants.swift */,
+				8DA80F861DE5B5DF00324917 /* CustomActivityIndicatorView.swift */,
+				8DAB276A1E03F910008E34AE /* DownLoadedCourseVideo.swift */,
+				8DEE73EC1DC77EA900EC8C68 /* Info.plist */,
+				8D07438E1FD9559C000C9F40 /* awsconfiguration.json */,
+				8DEE73E91DC77EA900EC8C68 /* LaunchScreen.storyboard */,
+				8D3A7CED1E24E53100B1C723 /* long_beep.mp3 */,
+				8DEE73E41DC77EA900EC8C68 /* Main.storyboard */,
+				8D680E961DF1C0B100738D85 /* otiapp-Bridging-Header.h */,
+				8D680E9A1DF5930600738D85 /* otiapp.entitlements */,
+				8D680EA11DF6EE5300738D85 /* OTIGlobalFunctions.swift */,
+				8DA80F781DE481C100324917 /* OTINavigationController.swift */,
+				8D295A461DFAB772008CC54F /* OTIUpload.swift */,
+				8DEE740E1DC8A1F200EC8C68 /* OTIViewController.swift */,
+				8D680E911DF09CB200738D85 /* VideoPlayerViewController.swift */,
+				8DBE313D1DDB6C9400028A61 /* VideoRecorderViewController.swift */,
+				8DA80F761DE45F2200324917 /* VideosViewController.swift */,
+				8DE0D9FE1E0047BB00CCE9DC /* RecordedVideo.swift */,
+				8D0743901FDA8A87000C9F40 /* VideoReview.swift */,
+				8D34FFEB203C47DC00F479E3 /* OTIVideo.swift */,
+				8DB4A5D92315A17000006209 /* NetworkState.swift */,
+			);
+			path = otiapp;
+			sourceTree = "<group>";
+		};
+		8DEE73F41DC77EA900EC8C68 /* otiappTests */ = {
+			isa = PBXGroup;
+			children = (
+				8DEE73F51DC77EA900EC8C68 /* otiappTests.swift */,
+				8DEE73F71DC77EA900EC8C68 /* Info.plist */,
+			);
+			path = otiappTests;
+			sourceTree = "<group>";
+		};
+		8DEE73FF1DC77EA900EC8C68 /* otiappUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8DEE74001DC77EA900EC8C68 /* otiappUITests.swift */,
+				8DEE74021DC77EA900EC8C68 /* Info.plist */,
+			);
+			path = otiappUITests;
+			sourceTree = "<group>";
+		};
+		DA581719C1BDFB9C75AA4496 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9587ABB61D86D25C9EC13F2A /* Pods-otiapp.debug.xcconfig */,
+				49C4F02AF5F06C8F99E1689E /* Pods-otiapp.release.xcconfig */,
+				BB0743B0E4F93ED12BBE94F2 /* Pods-otiapp.staging.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8DEE73DC1DC77EA900EC8C68 /* otiapp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DEE74051DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiapp" */;
+			buildPhases = (
+				168817D7B19ED72F182E939D /* [CP] Check Pods Manifest.lock */,
+				8DEE73D91DC77EA900EC8C68 /* Sources */,
+				8DEE73DA1DC77EA900EC8C68 /* Frameworks */,
+				8DEE73DB1DC77EA900EC8C68 /* Resources */,
+				FC7235ADB7A75E4AAF71B515 /* [CP] Embed Pods Frameworks */,
+				1F47B49F27999FB70074B0B5 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = otiapp;
+			productName = otiapp;
+			productReference = 8DEE73DD1DC77EA900EC8C68 /* otiapp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8DEE73F01DC77EA900EC8C68 /* otiappTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DEE74081DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiappTests" */;
+			buildPhases = (
+				8DEE73ED1DC77EA900EC8C68 /* Sources */,
+				8DEE73EE1DC77EA900EC8C68 /* Frameworks */,
+				8DEE73EF1DC77EA900EC8C68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8DEE73F31DC77EA900EC8C68 /* PBXTargetDependency */,
+			);
+			name = otiappTests;
+			productName = otiappTests;
+			productReference = 8DEE73F11DC77EA900EC8C68 /* otiappTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8DEE73FB1DC77EA900EC8C68 /* otiappUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DEE740B1DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiappUITests" */;
+			buildPhases = (
+				8DEE73F81DC77EA900EC8C68 /* Sources */,
+				8DEE73F91DC77EA900EC8C68 /* Frameworks */,
+				8DEE73FA1DC77EA900EC8C68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8DEE73FE1DC77EA900EC8C68 /* PBXTargetDependency */,
+			);
+			name = otiappUITests;
+			productName = otiappUITests;
+			productReference = 8DEE73FC1DC77EA900EC8C68 /* otiappUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8DEE73D51DC77EA900EC8C68 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0810;
+				LastUpgradeCheck = 1250;
+				ORGANIZATIONNAME = "Online Tennis Instruction GmbH";
+				TargetAttributes = {
+					8DEE73DC1DC77EA900EC8C68 = {
+						CreatedOnToolsVersion = 8.1;
+						LastSwiftMigration = 1250;
+						SystemCapabilities = {
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+							com.apple.GameCenter = {
+								enabled = 0;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+							com.apple.Push = {
+								enabled = 0;
+							};
+							com.apple.SafariKeychain = {
+								enabled = 1;
+							};
+						};
+					};
+					8DEE73F01DC77EA900EC8C68 = {
+						CreatedOnToolsVersion = 8.1;
+						LastSwiftMigration = 1250;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8DEE73DC1DC77EA900EC8C68;
+					};
+					8DEE73FB1DC77EA900EC8C68 = {
+						CreatedOnToolsVersion = 8.1;
+						LastSwiftMigration = 1250;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8DEE73DC1DC77EA900EC8C68;
+					};
+				};
+			};
+			buildConfigurationList = 8DEE73D81DC77EA900EC8C68 /* Build configuration list for PBXProject "otiapp" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8DEE73D41DC77EA900EC8C68;
+			productRefGroup = 8DEE73DE1DC77EA900EC8C68 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8DEE73DC1DC77EA900EC8C68 /* otiapp */,
+				8DEE73F01DC77EA900EC8C68 /* otiappTests */,
+				8DEE73FB1DC77EA900EC8C68 /* otiappUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8DEE73DB1DC77EA900EC8C68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D3A7CE61E0D123500B1C723 /* beep_tone.mp3 in Resources */,
+				8D3A7CEE1E24E53100B1C723 /* long_beep.mp3 in Resources */,
+				8D07438F1FD9559C000C9F40 /* awsconfiguration.json in Resources */,
+				8DEE73EB1DC77EA900EC8C68 /* LaunchScreen.storyboard in Resources */,
+				8D91CB951FDE762F002CDB81 /* Assets.xcassets in Resources */,
+				8DEE73E61DC77EA900EC8C68 /* Main.storyboard in Resources */,
+				1FF35A59264EDC21008CDB5F /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73EF1DC77EA900EC8C68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FF35A5A264EDC21008CDB5F /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73FA1DC77EA900EC8C68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FF35A5B264EDC21008CDB5F /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		168817D7B19ED72F182E939D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-otiapp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1F47B49F27999FB70074B0B5 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
+		};
+		FC7235ADB7A75E4AAF71B515 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-otiapp/Pods-otiapp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-otiapp/Pods-otiapp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-otiapp/Pods-otiapp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8DEE73D91DC77EA900EC8C68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DA80F791DE481C100324917 /* OTINavigationController.swift in Sources */,
+				8DE0D9FF1E0047BB00CCE9DC /* RecordedVideo.swift in Sources */,
+				8D34FFEC203C47DC00F479E3 /* OTIVideo.swift in Sources */,
+				8D680E991DF1C0C800738D85 /* ASBPlayerScrubbing.m in Sources */,
+				8DBE313E1DDB6C9400028A61 /* VideoRecorderViewController.swift in Sources */,
+				8DA80F871DE5B5DF00324917 /* CustomActivityIndicatorView.swift in Sources */,
+				8D295A471DFAB772008CC54F /* OTIUpload.swift in Sources */,
+				8D7230311DF035BA00230F83 /* Constants.swift in Sources */,
+				8DB4A5DA2315A17000006209 /* NetworkState.swift in Sources */,
+				8DEE740F1DC8A1F200EC8C68 /* OTIViewController.swift in Sources */,
+				8D680E921DF09CB200738D85 /* VideoPlayerViewController.swift in Sources */,
+				8D27C8DD1E40FAF00049ECD3 /* VideosViewController.swift in Sources */,
+				8DEE73E11DC77EA900EC8C68 /* AppDelegate.swift in Sources */,
+				8D680EA21DF6EE5300738D85 /* OTIGlobalFunctions.swift in Sources */,
+				8DAB276B1E03F910008E34AE /* DownLoadedCourseVideo.swift in Sources */,
+				8D0743911FDA8A87000C9F40 /* VideoReview.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73ED1DC77EA900EC8C68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DEE73F61DC77EA900EC8C68 /* otiappTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DEE73F81DC77EA900EC8C68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DEE74011DC77EA900EC8C68 /* otiappUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8DEE73F31DC77EA900EC8C68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8DEE73DC1DC77EA900EC8C68 /* otiapp */;
+			targetProxy = 8DEE73F21DC77EA900EC8C68 /* PBXContainerItemProxy */;
+		};
+		8DEE73FE1DC77EA900EC8C68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8DEE73DC1DC77EA900EC8C68 /* otiapp */;
+			targetProxy = 8DEE73FD1DC77EA900EC8C68 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8DEE73E41DC77EA900EC8C68 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8DEE73E51DC77EA900EC8C68 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		8DEE73E91DC77EA900EC8C68 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8DEE73EA1DC77EA900EC8C68 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1F37C1952677927700267355 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS[arch=*]" = STAGING;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Staging;
+		};
+		1F37C1962677927700267355 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BB0743B0E4F93ED12BBE94F2 /* Pods-otiapp.staging.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = otiapp/otiapp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 57;
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiapp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		1F37C1972677927700267355 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				HEADER_SEARCH_PATHS = "${SRCROOT}/Pods/Firebase/CoreOnly/Sources";
+				INFOPLIST_FILE = otiappTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/otiapp.app/otiapp";
+			};
+			name = Staging;
+		};
+		1F37C1982677927700267355 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiappUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = otiapp;
+			};
+			name = Staging;
+		};
+		8DEE74031DC77EA900EC8C68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8DEE74041DC77EA900EC8C68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS[arch=*]" = RELEASE;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8DEE74061DC77EA900EC8C68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9587ABB61D86D25C9EC13F2A /* Pods-otiapp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = otiapp/otiapp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 57;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiapp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8DEE74071DC77EA900EC8C68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 49C4F02AF5F06C8F99E1689E /* Pods-otiapp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = otiapp/otiapp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 57;
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiapp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.3.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "otiapp/otiapp-Bridging-Header.h";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8DEE74091DC77EA900EC8C68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				HEADER_SEARCH_PATHS = "${SRCROOT}/Pods/Firebase/CoreOnly/Sources";
+				INFOPLIST_FILE = otiappTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/otiapp.app/otiapp";
+			};
+			name = Debug;
+		};
+		8DEE740A1DC77EA900EC8C68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				HEADER_SEARCH_PATHS = "${SRCROOT}/Pods/Firebase/CoreOnly/Sources";
+				INFOPLIST_FILE = otiappTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/otiapp.app/otiapp";
+			};
+			name = Release;
+		};
+		8DEE740C1DC77EA900EC8C68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiappUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = otiapp;
+			};
+			name = Debug;
+		};
+		8DEE740D1DC77EA900EC8C68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = N3K89PB93L;
+				INFOPLIST_FILE = otiappUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mdgtechnology.otiappUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = otiapp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8DEE73D81DC77EA900EC8C68 /* Build configuration list for PBXProject "otiapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DEE74031DC77EA900EC8C68 /* Debug */,
+				8DEE74041DC77EA900EC8C68 /* Release */,
+				1F37C1952677927700267355 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8DEE74051DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DEE74061DC77EA900EC8C68 /* Debug */,
+				8DEE74071DC77EA900EC8C68 /* Release */,
+				1F37C1962677927700267355 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8DEE74081DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiappTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DEE74091DC77EA900EC8C68 /* Debug */,
+				8DEE740A1DC77EA900EC8C68 /* Release */,
+				1F37C1972677927700267355 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8DEE740B1DC77EA900EC8C68 /* Build configuration list for PBXNativeTarget "otiappUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DEE740C1DC77EA900EC8C68 /* Debug */,
+				8DEE740D1DC77EA900EC8C68 /* Release */,
+				1F37C1982677927700267355 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8DEE73D51DC77EA900EC8C68 /* Project object */;
+}

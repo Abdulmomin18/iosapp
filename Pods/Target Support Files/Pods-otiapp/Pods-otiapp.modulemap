@@ -1,0 +1,6 @@
+framework module Pods_otiapp {
+  umbrella header "Pods-otiapp-umbrella.h"
+
+  export *
+  module * { export * }
+}
